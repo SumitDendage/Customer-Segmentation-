@@ -2,6 +2,14 @@
 
 Groups mall customers into segments by **annual income** and **spending score** using K-Means clustering, so marketing can target each group differently (for example high-income/low-spend customers versus young high spenders).
 
+<!-- live:start -->
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+**Website:** pre-built in [`docs/`](docs/) and ready to publish, see [Deployment](#deployment).
+
+![Screenshot of the website](docs/screenshot.jpg)
+<!-- live:end -->
+
 ![Python](https://img.shields.io/badge/Python-3.9+-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-EDA-150458?logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-K--Means-F7931E?logo=scikitlearn&logoColor=white)
@@ -32,6 +40,13 @@ Download the **Mall Customer Segmentation Data** (`Mall_Customers.csv`) from Kag
 ```bash
 jupyter notebook customer.ipynb
 ```
+
+## Deployment
+
+The website is pre-built as static files in [`docs/`](docs/), so it needs no build step:
+
+- **GitHub Pages:** *Settings → Pages → Deploy from a branch → `main` / `/docs`*. It is then served at https://sumitdendage.github.io/Customer-Segmentation-/
+- **Netlify or any static host:** import the repository; `netlify.toml` already points at `docs/`.
 
 ## Author
 

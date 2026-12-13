@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Segmentation with K-Means · Sumit Dendage</title>
+<meta name="description" content="Groups mall customers into five segments by annual income and spending score so marketing can target each group.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛍️</text></svg>">
+<link rel="stylesheet" href="showcase.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <nav class="top"><a class="brand" href="https://github.com/SumitDendage/Customer-Segmentation-">SumitDendage/Customer-Segmentation-</a><div><a href="#charts">Charts</a><a href="#notebooks">Notebooks</a><a href="#about">About</a><a href="https://github.com/SumitDendage/Customer-Segmentation-" class="gh">GitHub ↗</a></div></nav>
+    <h1>Customer Segmentation with K-Means</h1>
+    <p class="tagline">Groups mall customers into five segments by annual income and spending score so marketing can target each group.</p>
+    <ul class="tech"><li>Python</li><li>Pandas</li><li>Matplotlib</li><li>Seaborn</li><li>scikit-learn</li></ul>
+    <div class="stats"><div class="stat"><span>Customers</span><strong>200</strong></div><div class="stat"><span>Segments</span><strong>5</strong></div><div class="stat"><span>k chosen by</span><strong>Elbow method</strong></div><div class="stat"><span>Notebooks</span><strong>1</strong></div><div class="stat"><span>Charts</span><strong>2</strong></div></div>
+  </div>
+</header>
+<main class="wrap">
+  
+  <section id="charts"><h2>Charts from the analysis</h2><p class="sub">Rendered from the notebook outputs. Click a chart to enlarge it.</p><div class="gallery"><figure><a href="charts/customer-1.png"><img src="charts/customer-1.png" alt="The Elbow Point Graph" loading="lazy"></a><figcaption>The Elbow Point Graph</figcaption></figure><figure><a href="charts/customer-2.png"><img src="charts/customer-2.png" alt="Customer Groups" loading="lazy"></a><figcaption>Customer Groups</figcaption></figure></div></section>
+  <section id="notebooks"><h2>Notebooks</h2><p class="sub">Full notebooks with code and saved outputs.</p><div class="nbs"><a class="nb" href="notebooks/customer.html"><strong>customer.ipynb</strong><span>23 cells · 23 code · 2 charts</span><em>Open rendered notebook →</em></a></div></section>
+  <section id="about" class="readme"><h2>About the project</h2><p>Groups mall customers into segments by <strong>annual income</strong> and <strong>spending score</strong> using K-Means clustering, so marketing can target each group differently (for example high-income/low-spend customers versus young high spenders).</p>
+<p>
+
+
+</p>
+<h2>Workflow</h2>
+<ol>
+<li><strong>Data overview</strong> – 200 customers with <code>CustomerID</code>, <code>Gender</code>, <code>Age</code>, <code>Annual Income (k$)</code> and <code>Spending Score (1-100)</code>; shape, types, missing values and summary statistics.</li>
+<li><strong>Feature selection</strong> – income and spending score, the two dimensions that matter most for targeting.</li>
+<li><strong>Choosing <em>k</em></strong> – the <strong>elbow method</strong>: within-cluster sum of squares (WCSS) for <em>k</em> = 1…10.</li>
+<li><strong>Clustering</strong> – K-Means (<code>k-means++</code> initialisation) with <strong>5 clusters</strong>.</li>
+<li><strong>Visualisation</strong> – customers coloured by segment, with cluster centroids.</li>
+</ol>
+<h2>Segments to look for</h2>
+<p>With income on one axis and spending on the other, five clusters typically separate into: high income / high spend (priority customers), high income / low spend (untapped potential), low income / high spend, low income / low spend, and an average middle group.</p>
+<h2>Run it</h2>
+<pre><code class="language-bash">git clone https://github.com/SumitDendage/Customer-Segmentation-.git
+cd Customer-Segmentation-
+pip install pandas matplotlib seaborn scikit-learn jupyter
+</code></pre>
+<p>Download the <strong>Mall Customer Segmentation Data</strong> (<code>Mall_Customers.csv</code>) from Kaggle into the folder, then:</p>
+<pre><code class="language-bash">jupyter notebook customer.ipynb
+</code></pre>
+<h2>Author</h2>
+<p><strong>Sumit Dendage</strong> · <a href="https://github.com/SumitDendage">GitHub</a> · <a href="https://www.linkedin.com/in/sumit-dendage-636a50201">LinkedIn</a> · <a href="https://dendagesumitbalkrishna123.medium.com">Medium</a></p></section>
+  
+</main>
+<footer class="wrap"><span>By <a href="https://github.com/SumitDendage">Sumit Dendage</a></span><a href="https://github.com/SumitDendage/Customer-Segmentation-">Source code on GitHub</a></footer>
+</body>
+</html>
